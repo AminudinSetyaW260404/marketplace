@@ -2,30 +2,10 @@ import '../models/product_model.dart';
 import 'product_repository.dart';
 
 class InMemoryProductRepository implements ProductRepository {
-  final List<ProductModel> _products = [
-    const ProductModel(
-      id: 'prod-001',
-      sellerId: '2200016151',
-      sellerName: 'Aminuddin Setwa',
-      isSellerVerified: true,
-      title: 'Buku Rekayasa Perangkat Lunak - Pressman',
-      category: 'Buku Kuliah',
-      price: 65000,
-      condition: 'Bekas - Mulus 90%',
-      campusLocation: 'Kampus 4 UAD',
-    ),
-    const ProductModel(
-      id: 'prod-002',
-      sellerId: '2200016023',
-      sellerName: 'Candra Valentino',
-      isSellerVerified: true,
-      title: 'Meja Lipat Belajar Kayu Portable',
-      category: 'Perlengkapan Kos',
-      price: 45000,
-      condition: 'Bekas - Layak Pakai',
-      campusLocation: 'Kampus 3 UAD',
-    ),
-  ];
+  InMemoryProductRepository([List<ProductModel>? initialItems])
+      : _products = List.of(initialItems ?? []);
+
+  final List<ProductModel> _products;
 
   @override
   Future<List<ProductModel>> getAllProducts() async {
@@ -69,5 +49,10 @@ class InMemoryProductRepository implements ProductRepository {
         isSold: true,
       );
     }
+  }
+
+  @override
+  Future<void> clearAll() async {
+    _products.clear();
   }
 }
