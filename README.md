@@ -17,6 +17,6 @@ flutter run
 |-----------|--------|---------|
 | M01 Inisiasi | Selesai | m01-initiation |
 | M02 Spesifikasi | Selesai | m02-spec |
-| M03 Prototipe | sudah dimualai | m03 desain |
+| M03 Prototipe | sudah dimulai | m03 desain |
 | M04 Frontend | Belum mulai | - |
 | M05 API | Belum mulai | - |
