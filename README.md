@@ -1,4 +1,4 @@
-# [Marketplace mahasiswa] — Kelompok [02
+# [Marketplace mahasiswa] — Kelompok 
 Topik: Marketplace 
 Anggota:
 - [Laksana Yoga k] — [2200016055]
