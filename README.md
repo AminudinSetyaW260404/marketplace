@@ -1,16 +1,22 @@
-# marketplace_mahasiswa
+# [Marketplace mahasiswa] — Kelompok [02
+Topik: Marketplace 
+Anggota:
+- [Laksana Yoga k] — [2200016055]
+- [Aminudin setya w] — [2200016151]
+- [Baruna C satriani] — [2200016026]
+- [Chandra Valentino] — [2200016023]
 
-A new Flutter project.
+## Cara Menjalankan
+```bash
+flutter pub get
+flutter run
+```
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status Milestone
+| Milestone | Status | Tag git |
+|-----------|--------|---------|
+| M01 Inisiasi | Selesai | m01-initiation |
+| M02 Spesifikasi | Selesai | m02-spec |
+| M03 Prototipe | sudah dimualai | m03 desain |
+| M04 Frontend | Belum mulai | - |
+| M05 API | Belum mulai | - |
